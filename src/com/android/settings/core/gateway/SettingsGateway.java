@@ -225,6 +225,18 @@ import com.android.settings.wifi.tether.WifiTetherSettings;
 
 import com.android.settings.livedisplay.LiveDisplaySettings;
 import ink.kscope.settings.wifi.tether.WifiTetherClientManager;
+import com.android.settings.yukiverse.YukiVerseAddonsFragment;
+import com.android.settings.yukiverse.misc.MiscellaneousFragment;
+import com.android.settings.yukiverse.misc.PlayStoreDetachSettings;
+import com.android.settings.yukiverse.spoofing.AdvancedAppSpoofSettings;
+import com.android.settings.yukiverse.spoofing.AppHideSettings;
+import com.android.settings.yukiverse.spoofing.PixelPropsSettings;
+import com.android.settings.yukiverse.spoofing.PlayIntegrityFix;
+import com.android.settings.yukiverse.spoofing.SpoofingFragment;
+import com.android.settings.yukiverse.spoofing.TensorTargetsSettings;
+import com.android.settings.yukiverse.spoofing.TrickyStore;
+import com.android.settings.yukiverse.spoofing.TrickyStoreAppSettings;
+import com.android.settings.yukiverse.spoofing.UserSelectedAppSpoofSettings;
 
 public class SettingsGateway {
 
@@ -439,6 +451,18 @@ public class SettingsGateway {
             SafetyCenterQsFragment.class.getName(),
             LiveDisplaySettings.class.getName(),
             WifiTetherClientManager.class.getName(),
+            YukiVerseAddonsFragment.class.getName(),
+            SpoofingFragment.class.getName(),
+            TrickyStore.class.getName(),
+            TrickyStoreAppSettings.class.getName(),
+            PlayIntegrityFix.class.getName(),
+            AppHideSettings.class.getName(),
+            UserSelectedAppSpoofSettings.class.getName(),
+            AdvancedAppSpoofSettings.class.getName(),
+            PixelPropsSettings.class.getName(),
+            TensorTargetsSettings.class.getName(),
+            MiscellaneousFragment.class.getName(),
+            PlayStoreDetachSettings.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {

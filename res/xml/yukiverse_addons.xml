@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 YukiVerse
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/yukiverse_addons_title">
+
+    <Preference
+        android:key="yukiverse_spoofing"
+        android:title="@string/spoofing_title"
+        android:summary="@string/yukiverse_spoofing_summary"
+        android:fragment="com.android.settings.yukiverse.spoofing.SpoofingFragment" />
+
+    <Preference
+        android:key="yukiverse_miscellaneous"
+        android:title="@string/yukiverse_misc_title"
+        android:summary="@string/yukiverse_misc_summary"
+        android:fragment="com.android.settings.yukiverse.misc.MiscellaneousFragment" />
+
+    <Preference
+        android:key="yukiverse_plenhanced"
+        android:title="@string/yukiverse_plenhanced_title"
+        android:summary="@string/yukiverse_plenhanced_summary" />
+
+    <PreferenceCategory
+        android:key="yukiverse_device_extras_category"
+        android:title="@string/yukiverse_device_extras_category">
+
+        <Preference
+            android:key="yukiverse_andromeda_haptics"
+            android:title="@string/yukiverse_andromeda_haptics_title"
+            android:summary="@string/yukiverse_andromeda_haptics_summary" />
+
+        <Preference
+            android:key="yukiverse_power_profile"
+            android:title="@string/yukiverse_power_profile_title"
+            android:summary="@string/yukiverse_power_profile_summary" />
+
+        <Preference
+            android:key="yukiverse_yuki_charging"
+            android:title="@string/yukiverse_yuki_charging_title"
+            android:summary="@string/yukiverse_yuki_charging_summary" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

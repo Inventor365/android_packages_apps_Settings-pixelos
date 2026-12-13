@@ -52,6 +52,20 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:order="-125"
+        android:key="top_level_yukiverse_category"
+        android:layout="@layout/settingslib_expressive_untitled_preference_category">
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.yukiverse.YukiVerseAddonsFragment"
+            android:icon="@drawable/ic_settings_yukiverse_filled"
+            android:key="top_level_yukiverse"
+            android:order="-10"
+            android:title="@string/yukiverse_addons_title"
+            android:summary="@string/yukiverse_addons_summary"
+            settings:highlightableMenuKey="@string/menu_key_yukiverse"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:order="-120"
         android:key="top_level_personalize_category"
         android:layout="@layout/settingslib_expressive_untitled_preference_category">

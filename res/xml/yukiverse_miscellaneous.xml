@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 YukiVerse
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/yukiverse_misc_title">
+
+    <!-- Allow app downgrade -->
+    <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+        android:key="pm_downgrade_allowed"
+        android:title="@string/allow_downgrade_title"
+        android:summary="@string/allow_downgrade_summary"
+        android:defaultValue="false" />
+
+    <!-- Ignore secure window flags -->
+    <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+        android:key="window_ignore_secure"
+        android:title="@string/ignore_window_secure_title"
+        android:summary="@string/ignore_window_secure_summary"
+        android:defaultValue="false" />
+
+    <!-- Block PairIP license verification -->
+    <com.android.settings.custom.preference.SystemPropertySwitchPreference
+        android:key="persist.sys.pairip.activity.block"
+        android:title="@string/pairip_block_title"
+        android:summary="@string/pairip_block_summary"
+        android:defaultValue="false" />
+
+    <!-- Hide screen capture status -->
+    <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+        android:key="hide_screen_capture_status"
+        android:title="@string/hide_screen_capture_status_title"
+        android:summary="@string/hide_screen_capture_status_summary"
+        android:defaultValue="false" />
+
+    <!-- Three fingers swipe -->
+    <ListPreference
+        android:key="three_fingers_swipe"
+        android:title="@string/three_fingers_swipe_title"
+        android:entries="@array/hardware_keys_action_entries"
+        android:entryValues="@array/hardware_keys_action_values"
+        android:persistent="false" />
+
+    <!-- Detach from Play Store -->
+    <com.android.settings.custom.preference.GlobalSettingPrimarySwitchPreference
+        android:key="play_store_detach_enabled"
+        android:title="@string/play_store_detach_title"
+        android:summary="@string/play_store_detach_summary"
+        android:fragment="com.android.settings.yukiverse.misc.PlayStoreDetachSettings"
+        android:defaultValue="false" />
+
+    <!-- Pocket detection -->
+    <com.android.settings.custom.preference.SystemSettingSwitchPreference
+        android:key="pocket_judge"
+        android:title="@string/pocket_judge_title"
+        android:summary="@string/pocket_judge_summary"
+        android:defaultValue="false" />
+
+</PreferenceScreen>
