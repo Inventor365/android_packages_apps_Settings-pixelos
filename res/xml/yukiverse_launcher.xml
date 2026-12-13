@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 YukiVerse
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:key="yukiverse_launcher_screen"
+    android:title="@string/yukiverse_launcher_title">
+
+    <PreferenceCategory
+        android:key="yukiverse_blur_global_category"
+        android:title="@string/yukiverse_blur_category_title">
+
+        <SwitchPreferenceCompat
+            android:key="yuki_glass_enabled"
+            android:title="@string/yukiverse_blur_enabled_title"
+            android:summary="@string/yukiverse_blur_enabled_summary"
+            android:persistent="false" />
+
+        <ListPreference
+            android:key="yuki_glass_style"
+            android:title="@string/yukiverse_blur_style_title"
+            android:entries="@array/yukiverse_blur_style_entries"
+            android:entryValues="@array/yukiverse_blur_style_values"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_intensity"
+            android:title="@string/yukiverse_blur_intensity_title"
+            android:min="0"
+            android:max="200"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="yukiverse_blur_system_category"
+        android:title="@string/yukiverse_blur_system_category_title">
+
+        <ListPreference
+            android:key="yuki_glass_qs_mode"
+            android:title="@string/yukiverse_blur_qs_mode_title"
+            android:entries="@array/yukiverse_blur_surface_entries"
+            android:entryValues="@array/yukiverse_blur_surface_values"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="yuki_glass_qs_tiles"
+            android:title="@string/yukiverse_blur_qs_tiles_title"
+            android:summary="@string/yukiverse_blur_qs_tiles_summary"
+            android:persistent="false" />
+
+        <ListPreference
+            android:key="yuki_glass_shade_mode"
+            android:title="@string/yukiverse_blur_shade_mode_title"
+            android:entries="@array/yukiverse_blur_surface_entries"
+            android:entryValues="@array/yukiverse_blur_surface_values"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="yuki_glass_notif_cards"
+            android:title="@string/yukiverse_blur_notif_cards_title"
+            android:summary="@string/yukiverse_blur_notif_cards_summary"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="yuki_glass_dual_tone"
+            android:title="@string/yukiverse_blur_dual_tone_title"
+            android:summary="@string/yukiverse_blur_dual_tone_summary"
+            android:persistent="false" />
+
+        <ListPreference
+            android:key="yuki_glass_settings_mode"
+            android:title="@string/yukiverse_blur_settings_mode_title"
+            android:entries="@array/yukiverse_blur_surface_entries"
+            android:entryValues="@array/yukiverse_blur_surface_values"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_settings_radius"
+            android:title="@string/yukiverse_blur_settings_radius_title"
+            android:min="0"
+            android:max="100"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_settings_opacity"
+            android:title="@string/yukiverse_blur_settings_opacity_title"
+            android:min="40"
+            android:max="100"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="yukiverse_blur_launcher_category"
+        android:title="@string/yukiverse_blur_launcher_category_title">
+
+        <ListPreference
+            android:key="yuki_glass_recents_mode"
+            android:title="@string/yukiverse_blur_recents_mode_title"
+            android:entries="@array/yukiverse_blur_surface_entries"
+            android:entryValues="@array/yukiverse_blur_surface_values"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_recents_radius"
+            android:title="@string/yukiverse_blur_recents_radius_title"
+            android:min="0"
+            android:max="120"
+            android:persistent="false" />
+
+        <SwitchPreferenceCompat
+            android:key="yuki_glass_recents_actions"
+            android:title="@string/yukiverse_blur_recents_actions_title"
+            android:summary="@string/yukiverse_blur_recents_actions_summary"
+            android:persistent="false" />
+
+        <ListPreference
+            android:key="yuki_glass_drawer_mode"
+            android:title="@string/yukiverse_blur_drawer_mode_title"
+            android:entries="@array/yukiverse_blur_surface_entries"
+            android:entryValues="@array/yukiverse_blur_surface_values"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_drawer_radius"
+            android:title="@string/yukiverse_blur_drawer_radius_title"
+            android:min="0"
+            android:max="120"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_drawer_opacity"
+            android:title="@string/yukiverse_blur_drawer_opacity_title"
+            android:min="0"
+            android:max="100"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="yukiverse_blur_optics_category"
+        android:title="@string/yukiverse_blur_optics_category_title">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_frost"
+            android:title="@string/yukiverse_blur_frost_title"
+            android:min="0"
+            android:max="100"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_refraction"
+            android:title="@string/yukiverse_blur_refraction_title"
+            android:min="0"
+            android:max="100"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_dispersion"
+            android:title="@string/yukiverse_blur_dispersion_title"
+            android:min="0"
+            android:max="100"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_depth"
+            android:title="@string/yukiverse_blur_depth_title"
+            android:min="20"
+            android:max="200"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_vibrancy"
+            android:title="@string/yukiverse_blur_vibrancy_title"
+            android:min="0"
+            android:max="100"
+            android:persistent="false" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="yuki_glass_rim"
+            android:title="@string/yukiverse_blur_rim_title"
+            android:min="0"
+            android:max="100"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="yukiverse_blur_actions_category"
+        android:title="@string/yukiverse_blur_actions_category_title">
+
+        <Preference
+            android:key="yukiverse_blur_reset"
+            android:title="@string/yukiverse_blur_reset_title"
+            android:summary="@string/yukiverse_blur_reset_summary" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="yukiverse_launcher_footer"
+        android:title="@string/yukiverse_launcher_footer_text"
+        android:selectable="false"
+        settings:searchable="false" />
+
+</PreferenceScreen>

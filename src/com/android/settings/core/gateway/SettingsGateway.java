@@ -226,6 +226,7 @@ import com.android.settings.wifi.tether.WifiTetherSettings;
 import com.android.settings.livedisplay.LiveDisplaySettings;
 import ink.kscope.settings.wifi.tether.WifiTetherClientManager;
 import com.android.settings.yukiverse.YukiVerseAddonsFragment;
+import com.android.settings.yukiverse.launcher.YukiVerseLauncherFragment;
 import com.android.settings.yukiverse.misc.MiscellaneousFragment;
 import com.android.settings.yukiverse.misc.PlayStoreDetachSettings;
 import com.android.settings.yukiverse.spoofing.AdvancedAppSpoofSettings;
@@ -452,7 +453,9 @@ public class SettingsGateway {
             LiveDisplaySettings.class.getName(),
             WifiTetherClientManager.class.getName(),
             YukiVerseAddonsFragment.class.getName(),
+            YukiVerseLauncherFragment.class.getName(),
             SpoofingFragment.class.getName(),
+
             TrickyStore.class.getName(),
             TrickyStoreAppSettings.class.getName(),
             PlayIntegrityFix.class.getName(),

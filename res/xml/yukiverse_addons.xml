@@ -20,9 +20,16 @@
         android:fragment="com.android.settings.yukiverse.misc.MiscellaneousFragment" />
 
     <Preference
+        android:key="yukiverse_launcher"
+        android:title="@string/yukiverse_launcher_title"
+        android:summary="@string/yukiverse_launcher_summary"
+        android:fragment="com.android.settings.yukiverse.launcher.YukiVerseLauncherFragment" />
+
+    <Preference
         android:key="yukiverse_plenhanced"
         android:title="@string/yukiverse_plenhanced_title"
         android:summary="@string/yukiverse_plenhanced_summary" />
+
 
     <PreferenceCategory
         android:key="yukiverse_device_extras_category"

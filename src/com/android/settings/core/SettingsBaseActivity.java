@@ -84,6 +84,7 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
     protected AppBarLayout mAppBarLayout;
 
     private CollapsingToolbarDelegate mToolbarDelegate;
+    private com.android.settings.yukiverse.SettingsGlassHelper mSettingsGlassHelper;
 
     @Override
     public CategoryMixin getCategoryMixin() {
@@ -170,9 +171,28 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
                 com.android.settingslib.collapsingtoolbar.R.id.floating_toolbar);
         getToolbarDelegate().initFloatingToolbar(getApplicationContext(), toolbarLayout);
 
+        mSettingsGlassHelper = new com.android.settings.yukiverse.SettingsGlassHelper(this);
+        mSettingsGlassHelper.onCreate();
+
         if (DEBUG_TIMING) {
             Log.d(TAG, "onCreate took " + (System.currentTimeMillis() - startTime) + " ms");
         }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (mSettingsGlassHelper != null) {
+            mSettingsGlassHelper.onResume();
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (mSettingsGlassHelper != null) {
+            mSettingsGlassHelper.onDestroy();
+        }
+        super.onDestroy();
     }
 
     @Override

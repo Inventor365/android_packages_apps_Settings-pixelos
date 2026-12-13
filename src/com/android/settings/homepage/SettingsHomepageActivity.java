@@ -112,6 +112,7 @@ public class SettingsHomepageActivity extends FragmentActivity implements
     private View mHomepageView;
     private View mSuggestionView;
     private CategoryMixin mCategoryMixin;
+    private com.android.settings.yukiverse.SettingsGlassHelper mSettingsGlassHelper;
     private Set<HomepageLoadedListener> mLoadedListeners;
     private boolean mIsEmbeddingActivityEnabled;
     private boolean mIsTwoPane;
@@ -302,6 +303,25 @@ public class SettingsHomepageActivity extends FragmentActivity implements
         updateSplitLayout();
 
         enableTaskLocaleOverride();
+
+        mSettingsGlassHelper = new com.android.settings.yukiverse.SettingsGlassHelper(this);
+        mSettingsGlassHelper.onCreate();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (mSettingsGlassHelper != null) {
+            mSettingsGlassHelper.onResume();
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (mSettingsGlassHelper != null) {
+            mSettingsGlassHelper.onDestroy();
+        }
+        super.onDestroy();
     }
 
     @VisibleForTesting
@@ -430,6 +450,10 @@ public class SettingsHomepageActivity extends FragmentActivity implements
         if (!mIsEmbeddingActivityEnabled) {
             return;
         }
+        if (mSettingsGlassHelper != null && mSettingsGlassHelper.isGlassActive()) {
+            return;
+        }
+
 
         final Window window = getWindow();
         final int color = mIsTwoPane

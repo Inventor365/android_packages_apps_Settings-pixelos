@@ -58,4 +58,16 @@
         android:summary="@string/pocket_judge_summary"
         android:defaultValue="false" />
 
+    <!-- Sidebar / Freeform (LMOFreeform) -->
+    <Preference
+        android:key="yukiverse_sidebar"
+        android:title="@string/yukiverse_sidebar_title"
+        android:summary="@string/yukiverse_sidebar_summary">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.libremobileos.sidebar"
+            android:targetClass="com.libremobileos.sidebar.ui.sidebar.SidebarSettingsActivity" />
+    </Preference>
+
 </PreferenceScreen>
+

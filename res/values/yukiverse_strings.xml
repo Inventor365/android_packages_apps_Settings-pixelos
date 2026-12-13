@@ -279,17 +279,72 @@
     <string name="user_select_spoofing_profile_title">Select spoofing profile</string>
     <string name="user_selectable_app_spoofing_summary">Choose which apps to spoof device properties for</string>
     <string name="user_selectable_app_spoofing_title">App Spoofing</string>
-    <string name="yukiverse_addons_summary">Spoofing, miscellaneous tweaks &amp; Pixel Launcher Enhanced</string>
+    <string name="build_maintainer_default" translatable="false">Yuki</string>
+    <string name="build_maintainer_title">Compiled by : Yuki</string>
+    <string name="build_maintainer_card_title">Compiled by : %1$s</string>
+    <string name="build_maintainer_summary">Maintainer</string>
+    <string name="yukiverse_addons_summary">Spoofing, launcher blur &amp; glass, miscellaneous tweaks &amp; PLEnhanced</string>
     <string name="yukiverse_addons_title">YukiVerse Addons</string>
     <string name="yukiverse_andromeda_haptics_summary">Customize haptic feedback intensity and effects</string>
     <string name="yukiverse_andromeda_haptics_title">Andromeda Haptics</string>
     <string name="yukiverse_device_extras_category">Device extras</string>
+    <string name="yukiverse_launcher_summary">System-wide blur, Frosted &amp; Liquid Glass for QS, shade, Recents, and App Drawer</string>
+    <string name="yukiverse_launcher_title">Launcher</string>
     <string name="yukiverse_misc_summary">App downgrade, secure windows, PairIP block, screen capture, 3-finger swipe, Play Store detach &amp; pocket detection</string>
     <string name="yukiverse_misc_title">Miscellaneous</string>
-    <string name="yukiverse_plenhanced_summary">Customize Pixel Launcher with ROM-native hooks</string>
+    <string name="yukiverse_plenhanced_summary">Launch Pixel Launcher Enhanced directly</string>
     <string name="yukiverse_plenhanced_title">PLEnhanced</string>
+
+    <!-- YukiVerse Launcher Blur & Glass -->
+    <string name="yukiverse_blur_category_title">Global blur &amp; glass</string>
+    <string name="yukiverse_blur_system_category_title">System surfaces</string>
+    <string name="yukiverse_blur_launcher_category_title">Pixel Launcher surfaces</string>
+    <string name="yukiverse_blur_optics_category_title">Glass optics</string>
+    <string name="yukiverse_blur_actions_category_title">Actions</string>
+    <string name="yukiverse_blur_enabled_title">Enable blur &amp; glass</string>
+    <string name="yukiverse_blur_enabled_summary">Off by default for stock look; enable for Blur, Frosted (ColorOS), or Liquid Glass across QS, shade, and Pixel Launcher</string>
+    <string name="yukiverse_blur_style_title">Global blur style</string>
+    <string name="yukiverse_blur_style_off">Off (stock opaque)</string>
+    <string name="yukiverse_blur_style_standard">Standard Blur</string>
+    <string name="yukiverse_blur_style_frosted">Frosted Blur (ColorOS)</string>
+    <string name="yukiverse_blur_style_liquid">Liquid Glass</string>
+    <string name="yukiverse_blur_style_follow">Follow global style</string>
+    <string name="yukiverse_blur_intensity_title">Global blur intensity</string>
+    <string name="yukiverse_blur_qs_mode_title">Quick Settings blur style</string>
+    <string name="yukiverse_blur_qs_tiles_title">QS tile glass &amp; blur</string>
+    <string name="yukiverse_blur_qs_tiles_summary">Apply Frosted or Liquid Glass slabs to Quick Settings tiles</string>
+    <string name="yukiverse_blur_shade_mode_title">Notification shade blur style</string>
+    <string name="yukiverse_blur_notif_cards_title">Notification card glass</string>
+    <string name="yukiverse_blur_notif_cards_summary">Apply Frosted or Liquid Glass tinting to notification cards</string>
+    <string name="yukiverse_blur_dual_tone_title">Dual-tone shade</string>
+    <string name="yukiverse_blur_dual_tone_summary">Use distinct backdrop contrast between Quick Settings and notification shade</string>
+    <string name="yukiverse_blur_settings_mode_title">Settings UI blur style</string>
+    <string name="yukiverse_blur_settings_radius_title">Settings UI blur radius</string>
+    <string name="yukiverse_blur_settings_opacity_title">Settings UI veil opacity</string>
+    <string name="yukiverse_blur_recents_mode_title">Recents blur style</string>
+    <string name="yukiverse_blur_recents_radius_title">Recents blur radius</string>
+    <string name="yukiverse_blur_recents_actions_title">Recents action buttons glass</string>
+    <string name="yukiverse_blur_recents_actions_summary">Apply Frosted or Liquid Glass pills to Recents overview action buttons</string>
+    <string name="yukiverse_blur_drawer_mode_title">App Drawer blur style</string>
+    <string name="yukiverse_blur_drawer_radius_title">App Drawer blur radius</string>
+    <string name="yukiverse_blur_drawer_opacity_title">App Drawer veil opacity</string>
+    <string name="yukiverse_blur_frost_title">Frosted glaze opacity</string>
+    <string name="yukiverse_blur_refraction_title">Liquid refraction strength</string>
+    <string name="yukiverse_blur_dispersion_title">Chromatic dispersion</string>
+    <string name="yukiverse_blur_depth_title">Lens depth</string>
+    <string name="yukiverse_blur_vibrancy_title">Color vibrancy</string>
+    <string name="yukiverse_blur_rim_title">Rim specular highlight</string>
+    <string name="yukiverse_blur_reset_title">Reset blur &amp; glass to defaults</string>
+    <string name="yukiverse_blur_reset_summary">Restore stock opaque defaults and default Liquid Glass optics</string>
+    <string name="yukiverse_blur_reset_done">Blur &amp; glass settings restored to defaults</string>
+    <string name="yukiverse_launcher_footer_text">Blur &amp; glass effects are off by default and apply immediately without rebooting. Settings UI blur stays off even when global blur is enabled unless you explicitly choose a Settings blur style above.</string>
+    <string name="yukiverse_unit_percent" translatable="false">%</string>
+    <string name="yukiverse_unit_dp" translatable="false"> dp</string>
+
     <string name="yukiverse_power_profile_summary">Switch performance, balanced, battery, and adaptive thermal profiles</string>
     <string name="yukiverse_power_profile_title">Power Profile</string>
+    <string name="yukiverse_sidebar_summary">Floating app sidebar and freeform windows (LMOFreeform)</string>
+    <string name="yukiverse_sidebar_title">Sidebar &amp; freeform</string>
     <string name="yukiverse_spoofing_summary">TrickyStore, Play Integrity Fix, Hide Applist (HMA-OSS), device &amp; app spoofing</string>
     <string name="yukiverse_yuki_charging_summary">Fast charge modes, bypass charging, and night charging limits</string>
     <string name="yukiverse_yuki_charging_title">Yuki Charging Service</string>

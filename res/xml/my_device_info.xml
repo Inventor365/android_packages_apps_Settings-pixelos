@@ -27,8 +27,18 @@
         android:selectable="false"
         settings:isPreferenceVisible="false"/>
 
+    <!-- Build maintainer -->
+    <Preference
+        android:key="build_maintainer"
+        android:order="0"
+        android:title="@string/build_maintainer_title"
+        android:summary="@string/build_maintainer_summary"
+        settings:enableCopying="true"
+        settings:controller="com.android.settings.deviceinfo.BuildMaintainerPreferenceController"/>
+
     <PreferenceCategory
         android:key="basic_info_category"
+
         android:selectable="false"
         android:title="@string/my_device_info_basic_info_category_title">
 
