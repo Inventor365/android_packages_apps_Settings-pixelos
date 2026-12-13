@@ -21,6 +21,19 @@
     android:key="top_level_settings">
 
     <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:order="-150"
+        android:key="top_level_yukiverse_category">
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.yukiverse.YukiVerseAddonsFragment"
+            android:icon="@drawable/ic_homepage_yukiverse"
+            android:key="top_level_yukiverse"
+            android:order="-10"
+            android:title="@string/yukiverse_addons_title"
+            android:summary="@string/yukiverse_addons_summary"
+            settings:highlightableMenuKey="@string/menu_key_yukiverse"/>
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
+    <com.android.settingslib.widget.UntitledPreferenceCategory
         android:order="-140"
         android:key="top_level_account_category"/>
 
