@@ -7,13 +7,6 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:title="@string/yukiverse_misc_title">
 
-    <!-- Allow app downgrade -->
-    <com.android.settings.custom.preference.GlobalSettingSwitchPreference
-        android:key="pm_downgrade_allowed"
-        android:title="@string/allow_downgrade_title"
-        android:summary="@string/allow_downgrade_summary"
-        android:defaultValue="false" />
-
     <!-- Ignore secure window flags -->
     <com.android.settings.custom.preference.GlobalSettingSwitchPreference
         android:key="window_ignore_secure"
@@ -68,6 +61,49 @@
             android:targetPackage="com.libremobileos.sidebar"
             android:targetClass="com.libremobileos.sidebar.ui.sidebar.SidebarSettingsActivity" />
     </Preference>
+
+    <!-- Package manager controls (ROM-native CorePatch) -->
+    <PreferenceCategory
+        android:key="pm_controls_category"
+        android:title="@string/pm_controls_category_title">
+
+        <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+            android:key="pm_downgrade_allowed"
+            android:title="@string/allow_downgrade_title"
+            android:summary="@string/allow_downgrade_summary"
+            android:defaultValue="false" />
+
+        <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+            android:key="pm_bypass_signature_verification"
+            android:title="@string/pm_bypass_signature_verification_title"
+            android:summary="@string/pm_bypass_signature_verification_summary"
+            android:defaultValue="false" />
+
+        <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+            android:key="pm_bypass_min_sdk"
+            android:title="@string/pm_bypass_min_sdk_title"
+            android:summary="@string/pm_bypass_min_sdk_summary"
+            android:defaultValue="false" />
+
+        <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+            android:key="pm_allow_legacy_install"
+            android:title="@string/pm_allow_legacy_install_title"
+            android:summary="@string/pm_allow_legacy_install_summary"
+            android:defaultValue="false" />
+
+        <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+            android:key="pm_bypass_arsc_alignment"
+            android:title="@string/pm_bypass_arsc_alignment_title"
+            android:summary="@string/pm_bypass_arsc_alignment_summary"
+            android:defaultValue="false" />
+
+        <com.android.settings.custom.preference.GlobalSettingSwitchPreference
+            android:key="pm_disable_verification_agent"
+            android:title="@string/pm_disable_verification_agent_title"
+            android:summary="@string/pm_disable_verification_agent_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
 
 </PreferenceScreen>
 
